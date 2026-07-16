@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password generator</title>
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    
+    <div class="main">
+        <div class="firstDiv">
+            <h1 id="newPass"></h1>
+            <i class="fa-regular fa-copy" style="color: rgb(137, 133, 133);" id="copyBtn"></i>
+        </div>
+     
+        <div class="secondDiv">
+        <input type="range" id="range" min="6" max="20" value="10">
+        <p id="rangeVal"></p>
+        </div>
+      
+
+        <div class="thirdDiv">
+            <input type="checkbox" name="capLet" id="capLet">
+            <label for="capLet">UpperCase</label>
+            <br>
+
+            <input type="checkbox" name="smalLet" id="smalLet">
+            <label for="smalLet">LowerCase</label>
+            <br>
+
+            <input type="checkbox" name="number" id="number">
+            <label for="number">Number</label>
+            <br>
+
+            <input type="checkbox" name="symbol" id="symbol">
+            <label for="symbol">Symbol</label>
+        </div>
+
+        <button id="genPass">Generate Password</button>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
